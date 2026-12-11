@@ -1,0 +1,10 @@
+{
+  "name": "good-adventure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A dark fantasy browser RPG prototype.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
