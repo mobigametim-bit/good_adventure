@@ -16,7 +16,7 @@ export function calculateStats(hero, gearOverride = null) {
   return {
     maxHp,
     maxStamina,
-    attack: 3 + attrs.strength * 1.5 + (weapon.attack || 0),
+    attack: 3 + attrs.strength * 1.4 + attrs.agility * 0.55 + attrs.will * 0.35 + (weapon.attack || 0),
     defense: Math.floor(attrs.endurance / 2) + (armor.defense || 0) + (charm.defense || 0),
     accuracy: attrs.agility * 2 + (weapon.accuracy || 0),
     agility: attrs.agility + (armor.agility || 0),
@@ -244,7 +244,7 @@ export function playerAction(state, action, rng = Math.random) {
 
   if (action === "fast") {
     damage = Math.max(2, Math.round(stats.attack - enemy.defense + randomInt(-1, 2, rng)));
-    if (rng() < 0.08) damage = Math.round(damage * 1.5);
+    const criticalChance = Math.min(0.24, 0.06 + stats.accuracy / 100);\n    if (rng() < criticalChance) damage = Math.round(damage * 1.5);
     enemy.currentHp -= damage;
     hero.stamina = Math.min(stats.maxStamina, hero.stamina + 1);
     playerMessage = `Ты наносишь быстрый удар: ${damage} урона.`;
