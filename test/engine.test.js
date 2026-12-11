@@ -154,7 +154,19 @@ test("the complete Gray Road route can be finished and rewards are delivered", a
   restAtNode(state, false);
   advanceNode(state);
 
-  assert.equal(state.run.route[state.run.nodeIndex].type, "encounter");
+  assert.equal(state.run.route[state.run.nodeIndex].enemy, "hound");
+  startCombat(state);
+  state.run.combat.enemy.currentHp = 1;
+  playerAction(state, "fast", () => 0.5);
+  advanceNode(state);
+
+  assert.equal(state.run.route[state.run.nodeIndex].enemy, "guard");
+  startCombat(state);
+  state.run.combat.enemy.currentHp = 1;
+  playerAction(state, "fast", () => 0.5);
+  advanceNode(state);
+
+  assert.equal(state.run.route[state.run.nodeIndex].enemy, "acolyte");
   startCombat(state);
   state.run.combat.enemy.currentHp = 1;
   playerAction(state, "fast", () => 0.5);
