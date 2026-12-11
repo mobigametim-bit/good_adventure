@@ -244,7 +244,8 @@ export function playerAction(state, action, rng = Math.random) {
 
   if (action === "fast") {
     damage = Math.max(2, Math.round(stats.attack - enemy.defense + randomInt(-1, 2, rng)));
-    const criticalChance = Math.min(0.24, 0.06 + stats.accuracy / 100);\n    if (rng() < criticalChance) damage = Math.round(damage * 1.5);
+    const criticalChance = Math.min(0.24, 0.06 + stats.accuracy / 100);
+    if (rng() < criticalChance) damage = Math.round(damage * 1.5);
     enemy.currentHp -= damage;
     hero.stamina = Math.min(stats.maxStamina, hero.stamina + 1);
     playerMessage = `Ты наносишь быстрый удар: ${damage} урона.`;
@@ -295,7 +296,12 @@ export function playerAction(state, action, rng = Math.random) {
 
   const heavy = enemy.intent === "heavy";
   let incoming = Math.max(2, Math.round(enemy.damage * (heavy ? 1.55 : 1) - stats.defense * 0.45));
-  if (combat.defending) {
+  const dodged = rng() < Math.min(0.25, stats.agility * 0.03);
+  if (dodged) {
+    incoming = 0;
+    playerMessage = "Ты уходишь с линии удара. Противник рассекает пустоту.";
+    combat.defending = false;
+  } else if (combat.defending) {
     incoming = Math.max(0, incoming - (heavy ? stats.defense + 8 : stats.defense + 5));
     playerMessage = heavy && incoming === 0
       ? "Ты точно принимаешь удар на защиту и полностью гасишь замах."
