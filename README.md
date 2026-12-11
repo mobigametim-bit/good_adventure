@@ -8,10 +8,11 @@
 
 ## Статус
 
-Сейчас проект находится на этапе проектирования: подготовлены обзор проекта, дорожная карта и исследование референса.
+Сейчас проект находится на этапе проектирования: подготовлены дорожная карта, исследование референса и Game Design Document.
 
 - [ROADMAP.md — пошаговая дорожная карта](ROADMAP.md)
 - [docs/REFERENCE_NOTES.md — исследование CyberCode Online](docs/REFERENCE_NOTES.md)
+- [docs/GAME_DESIGN.md — концепция и спецификация MVP](docs/GAME_DESIGN.md)
 
 ## Референс для исследования
 
@@ -24,6 +25,7 @@
 
 - [ROADMAP.md](ROADMAP.md)
 - [REFERENCE_NOTES.md](docs/REFERENCE_NOTES.md)
+- [GAME_DESIGN.md](docs/GAME_DESIGN.md)
 
 ## Планируемый формат
 
