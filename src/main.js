@@ -74,7 +74,7 @@ function render() {
     '<main class="layout">' +
       '<aside class="left-column">' +
         '<div class="location-card"><div class="eyebrow">ЗАБРОШЕННЫЙ МОНАСТЫРЬ</div><h1>Старые ворота</h1><p>Камень почернел от копоти. За дверью кто-то всё ещё несёт караул.</p><div class="location-footer"><span>⌖ ПЕПЕЛЬНЫЕ ЗЕМЛИ</span><span>УГРОЗА VIII</span></div></div>' +
-        '<div class="side-panel hero-summary"><div class="panel-heading">СОСТОЯНИЕ ПУТНИКА <span>✦</span></div><div class="summary-row"><span>Уровень</span><b>8</b></div><div class="summary-row"><span>Оружейное мастерство</span><b>72</b></div><div class="summary-row"><span>Точность</span><b>64%</b></div><div class="summary-row"><span>Настои</span><b>' + battle.potions + '</b></div></div>' +
+        '<div class="side-panel hero-summary"><div class="panel-heading">СОСТОЯНИЕ ПУТНИКА <span>✦</span></div><div class="summary-row"><span>Уровень</span><b>8</b></div><div class="summary-row"><span>Категорий оружия</span><b>3</b></div><div class="summary-row"><span>Множитель выстрела</span><b>×0,65–×1,60</b></div><div class="summary-row"><span>Настои</span><b>' + battle.potions + '</b></div></div>' +
         '<div class="side-panel legend-panel"><div class="panel-heading">ПОДСКАЗКА <span>?</span></div><p>Щит принимает урон первым. Когда он разрушен, снаряды начинают отнимать здоровье.</p><p>Точный момент выстрела увеличивает итоговый урон.</p></div>' +
       '</aside>' +
       '<section class="battle-column">' +
