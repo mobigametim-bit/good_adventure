@@ -6,7 +6,7 @@ import {
 
 test("precision zones return progressively stronger damage multipliers", () => {
   assert.equal(getPrecision(0.02).key, "weak");
-  assert.equal(getPrecision(0.32).key, "normal");
+  assert.equal(getPrecision(0.24).key, "normal");
   assert.equal(getPrecision(0.41).key, "good");
   assert.equal(getPrecision(0.5).key, "perfect");
 });

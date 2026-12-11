@@ -79,13 +79,13 @@ export function getPrecision(position) {
   const p = clamp(Number(position) || 0, 0, 1);
   const distance = Math.abs(p - 0.5);
 
-  if (distance <= 0.035) {
+  if (distance <= 0.08) {
     return { key: "perfect", label: "ИДЕАЛЬНО", multiplier: 1.6 };
   }
-  if (distance <= 0.11) {
+  if (distance <= 0.20) {
     return { key: "good", label: "ТОЧНО", multiplier: 1.25 };
   }
-  if (distance <= 0.22) {
+  if (distance <= 0.36) {
     return { key: "normal", label: "УВЕРЕННО", multiplier: 1 };
   }
   return { key: "weak", label: "СЛАБО", multiplier: 0.65 };

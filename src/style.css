@@ -86,13 +86,14 @@ button:disabled{opacity:.42;cursor:not-allowed}
 .weapon-damage{border-top:1px solid var(--line-soft);padding-top:7px;font-size:6px;letter-spacing:.1em;color:#898172;display:flex;justify-content:space-between;align-items:center}
 .weapon-damage strong{font:600 14px var(--serif);color:#e0c58d}
 .aim-panel{border:1px solid #514633;background:linear-gradient(145deg,#262117,#1b1915);padding:14px 15px 12px}
-.aim-labels{display:grid;grid-template-columns:14fr 20fr 32fr 20fr 14fr;text-align:center;font-size:6px;letter-spacing:.1em;color:#958a76;margin:13px 0 5px}
+.aim-labels{display:grid;grid-template-columns:14fr 16fr 8fr 24fr 8fr 16fr 14fr;text-align:center;font-size:6px;letter-spacing:.1em;color:#958a76;margin:13px 0 5px}
 .aim-labels b{color:var(--gold-bright)}
 .aim-track{height:25px;position:relative;border:1px solid #544733;background:#1a1713;overflow:hidden}
-.aim-zones{height:100%;display:grid;grid-template-columns:14fr 20fr 32fr 20fr 14fr}
-.aim-zones i:nth-child(1),.aim-zones i:nth-child(5){background:#713c35}
-.aim-zones i:nth-child(2),.aim-zones i:nth-child(4){background:#9b7042}
-.aim-zones i:nth-child(3){background:linear-gradient(90deg,#aa934e,#d5bd71,#aa934e);box-shadow:inset 0 0 12px #f4dc8c66}
+.aim-zones{height:100%;display:grid;grid-template-columns:14fr 16fr 8fr 24fr 8fr 16fr 14fr}
+.aim-zones i:nth-child(1),.aim-zones i:nth-child(7){background:#713c35}
+.aim-zones i:nth-child(2),.aim-zones i:nth-child(6){background:#9b7042}
+.aim-zones i:nth-child(3),.aim-zones i:nth-child(5){background:#c09b57}
+.aim-zones i:nth-child(4){background:linear-gradient(90deg,#aa934e,#e4cb7c,#aa934e);box-shadow:inset 0 0 12px #f4dc8c66}
 .aim-marker{position:absolute;top:-2px;bottom:-2px;left:0;width:3px;background:#fff2c7;box-shadow:0 0 6px 2px #fff0bc,0 0 16px #f1c66c;transform:translateX(-50%);animation:aim-sweep 1.85s linear infinite alternate}
 @keyframes aim-sweep{from{left:1%}to{left:99%}}
 .aim-footer{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;font-size:6px;letter-spacing:.1em;color:#8c8475}

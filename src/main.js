@@ -93,7 +93,7 @@ function render() {
         '</section>' +
         '<section class="aim-panel">' +
           '<div class="section-title"><div><div class="eyebrow">МИНИ-ИГРА ТОЧНОСТИ</div><h2>Поймай момент выстрела</h2></div><span>НАЖМИ В ЗОЛОТОЙ ЗОНЕ</span></div>' +
-          '<div class="aim-labels"><span>СЛАБО</span><span>НОРМАЛЬНО</span><b>ИДЕАЛЬНО</b><span>НОРМАЛЬНО</span><span>СЛАБО</span></div>' +
+          '<div class="aim-labels"><span>СЛАБО</span><span>НОРМАЛЬНО</span><span>ТОЧНО</span><b>ИДЕАЛЬНО</b><span>ТОЧНО</span><span>НОРМАЛЬНО</span><span>СЛАБО</span></div>' +
           '<div class="aim-track" id="aim-track"><div class="aim-zones"><i></i><i></i><i></i><i></i><i></i></div><div class="aim-marker" id="aim-marker"></div></div>' +
           '<div class="aim-footer"><span>МАРКЕР ДВИЖЕТСЯ В ОБЕ СТОРОНЫ</span><button class="button fire-button" data-action="fire" ' + (battle.status !== "active" ? "disabled" : "") + '>ВЫСТРЕЛИТЬ <span>↗</span></button><span>ПРОБЕЛ — ВЫСТРЕЛ</span></div>' +
           precisionResult() +
