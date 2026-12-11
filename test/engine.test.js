@@ -131,3 +131,46 @@ test("successful return transfers run loot into permanent inventory", () => {
   assert.equal(state.hero.inventory.beast_hide, 1);
   assert.equal(state.run, null);
 });
+
+
+test("the complete Gray Road route can be finished and rewards are delivered", async () => {
+  const { advanceNode } = await import("../src/engine.js");
+  const state = createNewGame("Путник", "soldier");
+  startExpedition(state);
+
+  resolveEvent(state, "pass");
+  advanceNode(state);
+  assert.equal(state.run.route[state.run.nodeIndex].type, "encounter");
+  startCombat(state);
+  state.run.combat.enemy.currentHp = 1;
+  playerAction(state, "fast", () => 0.5);
+  advanceNode(state);
+
+  assert.equal(state.run.route[state.run.nodeIndex].type, "cache");
+  openCache(state, "leave");
+  advanceNode(state);
+
+  assert.equal(state.run.route[state.run.nodeIndex].type, "rest");
+  restAtNode(state, false);
+  advanceNode(state);
+
+  assert.equal(state.run.route[state.run.nodeIndex].type, "encounter");
+  startCombat(state);
+  state.run.combat.enemy.currentHp = 1;
+  playerAction(state, "fast", () => 0.5);
+  advanceNode(state);
+
+  assert.equal(state.run.route[state.run.nodeIndex].type, "boss");
+  startCombat(state);
+  state.run.combat.enemy.currentHp = 1;
+  playerAction(state, "fast", () => 0.5);
+  advanceNode(state);
+
+  assert.equal(state.screen, "result");
+  assert.equal(state.run.outcome, "victory");
+  returnToHub(state);
+  assert.equal(state.screen, "hub");
+  assert.equal(state.run, null);
+  assert.equal(state.hero.quest.completed, true);
+  assert.ok(state.hero.silver > 24);
+});
