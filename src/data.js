@@ -86,7 +86,9 @@ export const ROUTE = [
   { id: "scavenger_encounter", type: "encounter", title: "Засада мародёров", enemy: "scavenger", icon: "⚔" },
   { id: "roadside_cache", type: "cache", title: "Забытый обоз", subtitle: "Среди грязи блеснул металл", icon: "▣" },
   { id: "old_shrine", type: "rest", title: "Придорожная часовня", subtitle: "Здесь ещё горит свеча", icon: "♧" },
+  { id: "marsh_hound", type: "encounter", title: "Шорох в низине", enemy: "hound", icon: "⚔" },
   { id: "crypt_guard", type: "encounter", title: "Страж у входа", enemy: "guard", icon: "⚔" },
+  { id: "ash_acolyte", type: "encounter", title: "Пепельная молитва", enemy: "acolyte", icon: "✦" },
   { id: "crypt_boss", type: "boss", title: "Склеп Безымянных", enemy: "executioner", icon: "♛" }
 ];
 
