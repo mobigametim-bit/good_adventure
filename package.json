@@ -5,6 +5,6 @@
   "type": "module",
   "description": "A dark fantasy browser RPG prototype.",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test && node --check src/main.js && node --check src/data.js && node --check src/engine.js"
   }
 }
